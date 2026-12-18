@@ -1,3 +1,6 @@
+**Silent Failures**  
+by Anuj Gupta
+
 # Two models for two things that cannot be built
 
 Two small Python scripts that do the arithmetic on two claims usually argued
